@@ -1,0 +1,330 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #fffcef;
+}
+nav{
+    background-color: #fdf8e1;
+    height: 60px;
+    width: 900px;
+    display: flex;
+    position: fixed;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 2px solid #76520e;
+    border-radius: 30px;
+    margin: 5px;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    background-color: #fdf8e1;
+    min-width: 180px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    /* box-shadow: 0 8px 20px rgba(0,0,0,0.15); */
+    flex-direction: column;
+    overflow: hidden;
+    /* border-radius: 10px; */
+    border: 2px solid #76520e;
+    border-radius: 0 0 15px 15px;
+    z-index: 999;
+    padding: 5px;
+}
+.dropdown:hover .dropdown-content{
+    display: flex;
+}
+.dropdown-content a{
+    padding: 14px 20px;
+    color: #dbb42c;
+    background-color: #fdf8e1;
+    text-align: left;
+    transition: 0.9s;
+}
+.dropdown-content a:hover{
+    background-color: #dbb42c;
+    color: white;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    color: #dbb42c;
+}
+h4{
+    text-align: center;
+    color: #76520e;
+    margin: 70px;
+    font-size: 50px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+    letter-spacing: 2px;
+}
+.drop-down {
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px solid #926c15;
+    height: 30px;
+    width: 800px;
+    align-items: center;
+    margin: auto;
+}
+/* first */
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    cursor: pointer;
+}
+.box1{
+    background-image: url("./explore5.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box2{
+    background-image: url("./nk2.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box3{
+    background-image: url("./nk3.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box4{
+    background-image: url("./nk4.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    align-items: center;
+}
+button{
+    color: #dbb42c;
+    background-color: #fdf8e1;
+    border: none;
+    height: 30px;
+    width: 260px;
+    margin-top: 5px;
+    border: 2px solid #76520e;
+    border-radius: 0 0 12px 12px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+button:hover{
+    cursor: pointer;
+    background-color: #fcefb4;
+    color:  #76520e;
+    letter-spacing: 3px;
+}
+p{
+    text-align: center;
+    color: #76520e;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 25px;
+}
+/* second */
+.box5{
+    background-image: url("./nk5.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box6{
+    background-image: url("./nk6.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box7{
+    background-image: url("./nk7.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box8{
+    background-image: url("./nk8.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+/* third */
+.box9{
+    background-image: url("./nk9.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box10{
+    background-image: url("./nk10.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box11{
+    background-image: url("./nk11.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box12{
+    background-image: url("./nk12.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+/* fourth */
+.box13{
+    background-image: url("./nk13.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box14{
+    background-image: url("./nk14.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box15{
+    background-image: url("./nk15.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box16{
+    background-image: url("./nk16.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+/* fifth */
+.box17{
+    background-image: url("17");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box18{
+    background-image: url("./nk18.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box19{
+    background-image: url("./nk19.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box20{
+    background-image: url("./nk20.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 260px;
+    height: 320px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover,
+.box5:hover,
+.box6:hover,
+.box7:hover,
+.box8:hover,
+.box9:hover,
+.box10:hover,
+.box11:hover,
+.box12:hover,
+.box13:hover,
+.box14:hover,
+.box15:hover,
+.box16:hover,
+.box17:hover,
+.box18:hover,
+.box19:hover,
+.box20:hover{
+    transform: translateY(-8px);
+}
+[class^="box"]{
+    transition: 0.4s;
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+[class^="box"]:hover{
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,189 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color:  #fffcef;
+}
+nav{
+    background-color: #fdf8e1;
+    height: 60px;
+    width: 900px;
+    display: flex;
+    position: fixed;
+    /* top: 0%; */
+    justify-content: space-evenly;
+    align-items: center;
+    border: 2px solid #76520e;
+    border-radius: 30px;
+    margin: 10px;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    background-color: #fdf8e1;
+    min-width: 180px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    /* box-shadow: 0 8px 20px rgba(0,0,0,0.15); */
+    flex-direction: column;
+    overflow: hidden;
+    /* border-radius: 10px; */
+    border: 2px solid #76520e;
+    border-radius: 0 0 15px 15px;
+    z-index: 999;
+    padding: 5px;
+}
+.dropdown:hover .dropdown-content{
+    display: flex;
+}
+.dropdown-content a{
+    padding: 14px 20px;
+    color: #dbb42c;
+    background-color: #fdf8e1;
+    text-align: left;
+    transition: 0.9s;
+}
+.dropdown-content a:hover{
+    background-color: #dbb42c;
+    color: white;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    color: #dbb42c;
+}
+.container{
+    border: 2px solid black;
+    height: 600px;
+    width: 100%;
+    background-image: url("jewelery_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0,0,0,0.15);
+    background-blend-mode: darken;
+    /* margin-top: 80px; */
+}
+h1{
+    font-size: 90px;
+    text-align: center;
+    margin: 250px;
+    color: #fdf8e1;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 3px 3px 30px rgba(0,0,0,0.5);
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+    color: #dbb42c;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.20);
+}
+.container1{
+    display: flex;
+    gap: 15px;
+}
+.box1{
+    width: 240px;
+    height: 340px;
+    display: flex;
+    background-image: url("explore1.jpg");
+    background-size: cover;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.box2{
+    width: 240px;
+    height: 340px;
+    display: flex;
+    background-image: url("explore2.jpg");
+    background-size: cover;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.box3{
+    width: 240px;
+    height: 340px;
+    display: flex;
+    background-image: url("explore3.jpg");
+    background-size: cover;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.box4{
+    width: 240px;
+    height: 340px;
+    display: flex;
+    background-image: url("explore4.jpg");
+    background-size: cover;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.box5{
+    width: 240px;
+    height: 340px;
+    display: flex;
+    background-image: url("explore5.jpg");
+    background-size: cover;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+.column a{
+    background-color: #76520e;
+    width: 140px;
+    height: 45px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 50px;
+    margin-top: 6px;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.column a:hover{
+    background-color: #dbb42c;
+    color: white;
+}
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover,
+.box5:hover{
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+hr{
+    border-color: #dbb42c;
+    width: 900px;
+    margin: auto;
+}
+img{
+    width: 540px;
+    height: 570px;
+    margin-left: 15px;
+}
+section{
+    display: flex;
+    align-items: center;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    width: 650px;
+    margin-left: 20px;  
+    padding-left: 20px; 
+}
+.content h2{
+    text-align: left;
+}
+.content p{
+    font-size: 24px;
+    color: #76520e;
+}
+.container1 a{
+    color: #dbb42c;
+}
